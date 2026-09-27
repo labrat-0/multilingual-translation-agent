@@ -1,3 +1,5 @@
+<img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/wCP1WauwRX2Gr3Gir-actor-kAvobr8a7c3lK4xZJ-nCMrRMgp50-multilingual-translation-agent.png" alt="Multilingual Translation Agent logo" width="120">
+
 # Multilingual Translation Agent
 
 Multi-provider translation switchboard for AI agents. Translate text using LibreTranslate, OpenAI, Anthropic Claude, or Google Gemini through one stable JSON interface. MCP-ready for AI agent integration.
