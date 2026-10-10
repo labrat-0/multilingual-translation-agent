@@ -12,8 +12,8 @@ Multi-provider translation switchboard for AI agents. Translate text using Libre
 - **LLM-quality translation**: OpenAI, Anthropic, and Gemini for high-quality, context-aware output
 - **Stable JSON output**: `schema_version: "1.0"`, no missing keys, predictable contract
 - ISO 639-1 language validation with auto-detect support
-- 50+ supported languages
-- Per-character billing with deterministic cost tracking
+- Any ISO 639-1 language pair your chosen provider supports
+- Per-request character count and a cost estimate in every result (informational, the actor itself is free to run)
 - Configurable model, temperature, endpoint, retries, and timeout
 - MCP-ready for agent-to-agent workflows
 
@@ -53,8 +53,9 @@ Defined in `.actor/INPUT_SCHEMA.json`:
 | `model` | string | No | per-provider default | Override default model |
 | `endpoint` | string | No | -- | Custom API endpoint URL |
 | `temperature` | number | No | `0` | LLM randomness (0-1) |
-| `maxRetries` | integer | No | `3` | Max retry attempts |
-| `timeoutSecs` | integer | No | `30` | HTTP timeout in seconds |
+| `maxRetries` | integer | No | `3` | Max retry attempts (1-10) |
+| `timeoutSecs` | integer | No | `30` | HTTP timeout in seconds (5-120) |
+| `testMode` | boolean | No | `true` | Returns a mock response without calling any provider. Set to `false` for real translations |
 
 ### Environment Variables
 
@@ -70,6 +71,8 @@ APIFY_TOKEN=your-token apify run
 ```
 
 ### Example Inputs
+
+Test mode is on by default. Add `"testMode": false` to every example below to run a real translation.
 
 **LibreTranslate:**
 ```json
@@ -138,7 +141,7 @@ APIFY_TOKEN=your-token apify run
 - `src/agent/main.py` -- Actor entry point, input validation, orchestration, stable output
 - `src/agent/translator.py` -- Multi-provider translation engine (LibreTranslate, OpenAI, Anthropic, Gemini)
 - `src/agent/validation.py` -- Input validation, provider/model whitelists, SSRF prevention
-- `src/agent/pricing.py` -- Deterministic per-character billing ($0.00002/char)
+- `src/agent/pricing.py` -- Character count and cost estimate
 - `skill.md` -- Machine-readable skill contract for agent discovery
 
 ## Supported Models
@@ -196,4 +199,4 @@ This actor works as an MCP tool through Apify's hosted MCP server. No custom ser
 }
 ```
 
-AI agents can use this actor to translate text between 50+ languages using any of 4 providers, auto-detect source languages, and integrate multilingual translation into agent workflows -- all as a callable MCP tool.
+AI agents can use this actor to translate text between languages using any of 4 providers, auto-detect source languages, and integrate multilingual translation into agent workflows -- all as a callable MCP tool.
