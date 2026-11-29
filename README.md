@@ -1,7 +1,7 @@
 <!-- ratlabs:retired 2026-10-11 -->
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/ratlabs-banner.svg?v=202611290837" alt="RatLabs · Translation Agent" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/ratlabs-banner.svg?v=202611290858" alt="RatLabs · Translation Agent" width="100%"></a>
 
 ![python](https://img.shields.io/badge/python-multi--provider-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=python&logoColor=7aa2f7)
 ![models](https://img.shields.io/badge/models-openai_%C2%B7_claude_%C2%B7_gemini-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
@@ -218,7 +218,7 @@ AI agents can use this actor to translate text between languages using any of 4 
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/ratlabs-footer.svg?v=202611290837" alt="The universe is change; our life is what our thoughts make it. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/ratlabs-footer.svg?v=202611290858" alt="The universe is change; our life is what our thoughts make it. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
