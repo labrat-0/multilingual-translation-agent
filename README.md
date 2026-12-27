@@ -3,10 +3,7 @@
 
 <a href="https://github.com/labrat-0/multilingual-translation-agent"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/hero.svg?v=202612271" alt="Multilingual Translation Agent: Four translation providers. One JSON shape." width="100%"></a>
 
-![python](https://img.shields.io/badge/python-multi--provider-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=python&logoColor=edf3fb)
-![models](https://img.shields.io/badge/models-openai_%C2%B7_claude_%C2%B7_gemini-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
-![license](https://img.shields.io/badge/license-MIT-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/badges.svg?v=1" alt="python: multi-provider, models: openai · claude · gemini, license: MIT, ratlabs: lab" width="797"></a>
 
 </div>
 
