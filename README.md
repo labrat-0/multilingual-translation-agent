@@ -1,9 +1,9 @@
 <!-- ratlabs:retired 2026-10-11 -->
 <div align="center">
 
-<a href="https://github.com/labrat-0/multilingual-translation-agent"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/hero.svg?v=202612271" alt="Multilingual Translation Agent: Four translation providers. One JSON shape." width="100%"></a>
+<a href="https://github.com/labrat-0/multilingual-translation-agent"><img src="https://cdn.jsdelivr.net/gh/labrat-0/multilingual-translation-agent@43a7280ccfc2456d431d8a713c7880cdaca44933/.github/hero.svg" alt="Multilingual Translation Agent: Four translation providers. One JSON shape." width="100%"></a>
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/badges.svg?v=1" alt="python: multi-provider, models: openai · claude · gemini, license: MIT, ratlabs: lab" width="797"></a>
+<a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/multilingual-translation-agent@43a7280ccfc2456d431d8a713c7880cdaca44933/.github/badges.svg" alt="python: multi-provider, models: openai · claude · gemini, license: MIT, ratlabs: lab" width="797"></a>
 
 </div>
 
@@ -227,7 +227,7 @@ AI agents can use this actor to translate text between languages using any of 4 
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/multilingual-translation-agent/main/.github/ratlabs-footer.svg?v=202612271" alt="The universe is change; our life is what our thoughts make it. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://cdn.jsdelivr.net/gh/labrat-0/multilingual-translation-agent@43a7280ccfc2456d431d8a713c7880cdaca44933/.github/ratlabs-footer.svg" alt="The universe is change; our life is what our thoughts make it. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
